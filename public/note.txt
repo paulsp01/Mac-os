@@ -1,0 +1,89 @@
+/**
+ * @file: profile.config.ts
+ * @author: Swarnalee Paul
+ * @summary: Full Stack Developer (MERN Stack)
+ */
+
+// --------------------------------------------------
+// 1. CORE DEPENDENCIES & SKILLS
+// --------------------------------------------------
+
+const TECH_STACK = {
+  frontend: [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React.js",
+    "Tailwind CSS"
+  ],
+
+  backend: [
+    "Node.js",
+    "Express.js",
+    "MongoDB"
+  ],
+
+  tools: [
+    "Git",
+    "Render"
+  ]
+};
+
+// --------------------------------------------------
+// 2. EXPERIENCE LOG
+// --------------------------------------------------
+
+class ProfessionalHistory {
+
+  /** 
+   * FRONTEND DEVELOPER INTERN
+   * @period 3 Months
+   */
+  public Frontend_Internship(): void {
+    this.role = "Frontend Developer Intern";
+    this.focus = "Building responsive and interactive web applications";
+
+    // Worked with React.js and Tailwind CSS
+    // Developed UI components and responsive layouts
+  }
+
+}
+
+// --------------------------------------------------
+// 3. PROJECTS
+// --------------------------------------------------
+
+const projects = [
+  {
+    name: "Employee-Review-System",
+    tech: "Express js, JavaScript, CSS",
+    description:
+      "Developed a Employee-Review-System you can add employee,can give review,admin can add or delete employee "
+  },
+  {
+    name: "Online Piano",
+    tech: "HTML, CSS, JavaScript",
+    description:
+      "Built a simple music piano."
+  }
+];
+
+// --------------------------------------------------
+// 4. EDUCATION / TRAINING
+// --------------------------------------------------
+
+const training = [
+  "MERN Stack Development - Desun Academy (2026 - Present)"
+];
+
+export default new ProfessionalHistory();
+
+# TERMINAL OUTPUT
+# ---------------------------------------
+$ user --status
+> Name: Swarnalee Paul
+> Role: Full Stack Developer (MERN)
+> Status: Open to Opportunities
+> Location: Kolkata, India
+> Learning: MERN Stack
+> Ready.
